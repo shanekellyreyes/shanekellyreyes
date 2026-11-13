@@ -89,20 +89,6 @@ The long-term goal is a system that can provide interactive feedback during trai
 
 ---
 
-### 🏦 RIA Lab — Learning an Industry by Building
-
-RIA Lab is an independent synthetic wealth-advisory sandbox I built to learn how advisors, households, meetings, tasks, and operational workflows fit together.
-
-Instead of immediately trying to build a startup in an unfamiliar industry, I wanted to first model the domain and understand how the work actually happens.
-
-The project reinforced a product principle I want to keep carrying forward:
-
-> **Understand the workflow before trying to automate it.**
-
-*Independent educational project using synthetic data. Not affiliated with Savvy Wealth. No financial advice.*
-
----
-
 ## 🔬 Experience & What It's Teaching Me
 
 ### 🧠 Lawrence Berkeley National Laboratory — AI & Data Automation Intern
